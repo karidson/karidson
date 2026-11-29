@@ -4,6 +4,28 @@ Desenvolvedor entusiasta, estudante de Engenharia Civil e apaixonado por tecnolo
 
 🌐 [karidsonbessa.com](https://www.karidsonbessa.com) · 💼 [LinkedIn](https://www.linkedin.com/in/karidsonbessa/)
 
+## 🚀 Projetos em destaque
+
+Sistemas que eu criei e uso no dia a dia, com Claude Code como parceiro de desenvolvimento.
+
+| Projeto | O que faz | Tecnologias |
+|---|---|---|
+| [**Radar de Ofertas**](https://github.com/karidson/radar-de-ofertas) | Monitora grupos de ofertas do Telegram e avisa por bot quando o preço do produto desejado aparece. Painel web com login e 185 testes automáticos. | Python · FastAPI · Telethon · Docker |
+| [**Agenda da Família**](https://github.com/karidson/agenda-da-familia) | Calendário no celular e na TV, com lembretes em tela cheia, recados em áudio e vídeo e chamada celular → TV. | Node.js · PWA · Android TV · WebRTC |
+| [**Placar OBS Pickleball**](https://github.com/karidson/placar-obs-pickleball) | Placar ao vivo, cronômetro e faixa de rodapé para transmissões de torneios de pickleball. | Node.js · Express · OBS |
+
+## 🧰 Tecnologias
+
+![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white)
+![PHP](https://img.shields.io/badge/-PHP-777BB4?logo=php&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
+![SQLite](https://img.shields.io/badge/-SQLite-003B57?logo=sqlite&logoColor=white)
+
+## 📊 Atividade
+
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karidson/karidson/cards/about-dark.svg">
