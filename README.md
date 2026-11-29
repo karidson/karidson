@@ -14,6 +14,8 @@ Sistemas que eu criei e uso no dia a dia, com Claude Code como parceiro de desen
 | [**Agenda da Família**](https://github.com/karidson/agenda-da-familia) | Calendário no celular e na TV, com lembretes em tela cheia, recados em áudio e vídeo e chamada celular → TV. | Node.js · PWA · Android TV · WebRTC |
 | [**DESLIZOU**](https://github.com/karidson/deslizou-app) | App Android que analisa conversas exportadas do WhatsApp e mostra padrões e sinais em um relatório visual. Em fase de testes, com foco em privacidade. | Flutter · Laravel · IA · Docker |
 | [**ATS Pessoal**](https://github.com/karidson/ats-pessoal) | Organiza a busca por emprego: empresas, vagas, candidaturas, lembretes por e-mail, gráficos e cadastro de vaga com IA. | PHP · MySQL · Bootstrap |
+| [**Auto-Escola**](https://github.com/karidson/Auto-Escola) | Aplicativo de computador para autoescolas: alunos, instrutores, agenda de aulas e controle financeiro, com tema claro e escuro. | Python · CustomTkinter · SQLite |
+| [**Bingo do Churrasco**](https://github.com/karidson/Bingo) | Bingo online para eventos: cartelas únicas no celular, sorteio em tempo real e validação do ganhador. | PHP · MySQL · JavaScript |
 | [**Placar OBS Pickleball**](https://github.com/karidson/placar-obs-pickleball) | Placar ao vivo, cronômetro e faixa de rodapé para transmissões de torneios de pickleball. | Node.js · Express · OBS |
 
 ## 🧰 Tecnologias
