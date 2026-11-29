@@ -13,6 +13,7 @@ Sistemas que eu criei e uso no dia a dia, com Claude Code como parceiro de desen
 | [**Radar de Ofertas**](https://github.com/karidson/radar-de-ofertas) | Monitora grupos de ofertas do Telegram e avisa por bot quando o preço do produto desejado aparece. Painel web com login e 185 testes automáticos. | Python · FastAPI · Telethon · Docker |
 | [**Agenda da Família**](https://github.com/karidson/agenda-da-familia) | Calendário no celular e na TV, com lembretes em tela cheia, recados em áudio e vídeo e chamada celular → TV. | Node.js · PWA · Android TV · WebRTC |
 | [**DESLIZOU**](https://github.com/karidson/deslizou-app) | App Android que analisa conversas exportadas do WhatsApp e mostra padrões e sinais em um relatório visual. Em fase de testes, com foco em privacidade. | Flutter · Laravel · IA · Docker |
+| [**ATS Pessoal**](https://github.com/karidson/ats-pessoal) | Organiza a busca por emprego: empresas, vagas, candidaturas, lembretes por e-mail, gráficos e cadastro de vaga com IA. | PHP · MySQL · Bootstrap |
 | [**Placar OBS Pickleball**](https://github.com/karidson/placar-obs-pickleball) | Placar ao vivo, cronômetro e faixa de rodapé para transmissões de torneios de pickleball. | Node.js · Express · OBS |
 
 ## 🧰 Tecnologias
@@ -23,6 +24,7 @@ Sistemas que eu criei e uso no dia a dia, com Claude Code como parceiro de desen
 ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white)
 ![PHP](https://img.shields.io/badge/-PHP-777BB4?logo=php&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/-SQLite-003B57?logo=sqlite&logoColor=white)
 
 ## 📊 Atividade
